@@ -1,8 +1,8 @@
 # 💫 About Me
 
-**Junior Full Stack Developer** at **SmartB Solutions** (Malaysia), working on the Netforce ERP platform, a Tornado/XML-based stack with a React frontend. This is my longest and most hands-on role, where I build and maintain enterprise Accounts and Stock workflows, eCommerce integrations (Shopee, Lazada, TikTok Shop, Shopify, DHL, SPX Express, NinjaVan), and AI-powered features including OpenAI-driven sales order generation and a Bayesian decision-support system. I also handle server-side support and client configuration on custom domains.
+**Full Stack Developer** at **InApp Solutions** , working as a responsible backend developer for multiple microservices deployed on google cloud platform. My responsibilities include optimizing and managing backend resources and be aware of logging in case of malfunctions or failures. I am also tasked with new projects and services when needed like the most recent AI insurance calling app, that leverages GPT 4o and IVR navigation to get insurance details through payers in an automated manner, and can handover calls to operators incase a representative is reached.
 
-Before SmartB, I delivered Django backends, REST APIs, automation pipelines, and web scraping solutions across multiple companies, including a Rasa chatbot backend with Celery task queues (Elite Chain), image processing and HRM systems (Nixaam), and data cleaning with machine learning at Karachi Urban Lab.
+Before InApp, I was working on the Netforce ERP platform where I built and maintained enterprise Accounts and Stock workflows, eCommerce API integrations (Shopee, Lazada, TikTok Shop, Shopify, DHL, SPX Express, NinjaVan), and AI-powered features including OpenAI-driven sales order generation and a Bayesian decision-support system. I also handled server-side support and client configuration on custom domains.
 
 ## 🎓 Academic & AI Research
 
