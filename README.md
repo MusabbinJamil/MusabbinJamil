@@ -6,13 +6,22 @@ Before InApp, I was working on the Netforce ERP platform where I built and maint
 
 ## 🎓 Academic & AI Research
 
-MS Data Sciences graduate from IBA Karachi, with coursework in Machine Learning, Deep Learning, Probabilistic Reasoning, and Data Engineering. Academic projects include:
+**MS Data Sciences, IBA Karachi**
 
-- **FastMig**, a data migration platform using evolutionary computation and LLMs
-- **LLM-Based OCR Improvement**, semantic imputation on Azure Computer Vision output via OpenAI
-- **ETL Pipeline**, Airflow-orchestrated star schema data warehousing
-- **Trike AI**, reinforcement learning game agent
-- **Persona-Based Decision Making**, multi-persona LLM feedback with probabilistic verification
+📄 **Publication:** first author of *Evolutionary and Deep Reinforcement Learning for Sparse-Reward Autonomous Decision-Making: A Trike-Based Evaluation*, IEEE Conference on Engineering Informatics (ICEI 2026)
+
+### 📚 Coursework and what I built
+
+| Course | Topics | Projects |
+|---|---|---|
+| **Deep Learning** | CNNs, RNNs, LSTMs, attention, transformers, autoencoders, GANs | [Image classification and OCR](https://github.com/MusabbinJamil/DeepLearning): CNNs in PyTorch and Keras, 71% to 82% accuracy with ResNet-18 transfer learning, and LLMs filling gaps in Azure OCR output |
+| **Text Analytics** | Embeddings, BM25 and vector search, RAG, LangChain, BERT fine-tuning | [RAG question answering](https://github.com/MusabbinJamil/TextAnalytics) with Sentence-BERT and FAISS, plus fine-tuned DistilBERT, RoBERTa and ALBERT |
+| **Computational Intelligence** | Genetic algorithms, evolution strategies, differential evolution, PSO, ACO, fuzzy logic, reinforcement learning | [Trike AI](https://github.com/MusabbinJamil/CI_Trike): DQN, evolutionary, MCTS and Minimax game agents<br>[Bio-inspired algorithms dashboard](https://github.com/MusabbinJamil/pythonanywhere): GA, DE, PSO and ACO in Plotly Dash |
+| **Probabilistic Reasoning** | Bayesian networks, structure learning, Gibbs sampling | [LLM reliability pipeline](https://github.com/MusabbinJamil/Persona-Based-Data-Processing): LLM personas checked by a Bayesian network<br>[Bayesian network structure learning](https://github.com/MusabbinJamil/Structure-Learning) |
+| **Machine Learning I & II** | Classification, ensembles, class imbalance, clustering, GMMs, PCA | [Class imbalance study](https://github.com/MusabbinJamil/Musab_Hussain_ML) on three datasets<br>[Phishing URL clustering](https://github.com/MusabbinJamil/MachineLearning2): silhouette score from 0.225 to 0.575 |
+| **Data Analytics & Warehousing** | Star schemas, OLAP, ETL, Airflow, Power BI | [Supply chain data warehouse](https://github.com/MusabbinJamil/DataWarehousingProject) with an Airflow ETL and Power BI dashboard |
+| **DevOps** | Terraform, AWS, Docker, Jenkins | [AWS infrastructure as code](https://github.com/MusabbinJamil/Musabs-DevOps-Project): VPC, auto-scaling EC2, load balancer, RDS |
+| **MS Project** | Evolutionary computation, LLMs, ETL | [FastMig](https://github.com/MusabbinJamil/FastMig): data cleaning and migration platform |
 
 
 # 🌐 Socials:
